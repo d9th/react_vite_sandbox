@@ -10,14 +10,14 @@ export default defineConfig({
       {
         test: {
           name: "unit",
-          include: ["src/**/*.{test,spec}.{ts,tsx}"],
+          include: ["src/**/*.unit.test.{ts,tsx}"],
           environment: "node",
         },
       },
       {
         test: {
           name: "browser",
-          include: ["vitest-example/**/*.test.tsx"],
+          include: ["src/**/*.browser.test.{ts,tsx}", "vitest-example/**/*.browser.test.{ts,tsx}"],
           browser: {
             enabled: true,
             provider: playwright(),
