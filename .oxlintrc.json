@@ -7,10 +7,18 @@
   },
   "rules": {
     "import/consistent-type-specifier-style": ["error", "prefer-inline"],
+    "import/first": ["error", "absolute-first"],
     "import/no-duplicates": [
       "error",
       {
         "preferInline": true
+      }
+    ],
+    "sort-imports": [
+      "error",
+      {
+        "ignoreDeclarationSort": true,
+        "memberSyntaxSortOrder": ["all", "multiple", "single", "none"]
       }
     ],
     "react/rules-of-hooks": "error",
