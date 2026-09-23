@@ -1,4 +1,4 @@
-# Codebase Exploration Skill Design
+# Codebase Explorer Skill Design
 
 ## Goal
 
@@ -39,4 +39,4 @@ Create a reusable personal Codex skill that helps an agent understand an unfamil
 
 ## Implementation target
 
-Name the skill `codebase-exploration` and install it as a personal skill under `$CODEX_HOME/skills/codebase-exploration`, following the existing Codex skill conventions and the skill-creator workflow.
+Name the skill `codebase-explorer` and install it as a personal skill under `$CODEX_HOME/skills/codebase-explorer`, following the existing Codex skill conventions and the skill-creator workflow.
