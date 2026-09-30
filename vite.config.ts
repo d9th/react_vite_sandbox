@@ -20,6 +20,7 @@ export default defineConfig({
           include: ["src/**/*.browser.test.{ts,tsx}", "vitest-example/**/*.browser.test.{ts,tsx}"],
           browser: {
             enabled: true,
+            headless: false,
             provider: playwright(),
             instances: [{ browser: "chromium" }],
           },
