@@ -1,9 +1,17 @@
-import add, { type ResultExample } from "./example";
+import { useState } from "react";
 
-// lint確認用コンポーネント
 const Example = () => {
-  const result: ResultExample = add(1, 1);
-  return <h1>{result}</h1>;
+  const [count, setCount] = useState(0);
+  const handleIncrement = () => setCount((count) => count + 1);
+  return (
+    <>
+      <h1>Example Component</h1>
+      <div>{count}</div>
+      <button type="button" onClick={handleIncrement}>
+        Add
+      </button>
+    </>
+  );
 };
 
 export default Example;
